@@ -5,8 +5,9 @@ import requests
 import telebot
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 
-BOT_TOKEN = "9055838311:AAGWEeWfeFyvYl4EdstrDGe96cxYIH6YVJQ"
-CHAT_ID = 7003184852
+import os
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
+CHAT_ID = int(os.environ.get("CHAT_ID"))
 bot = telebot.TeleBot(BOT_TOKEN)
 
 KEYWORDS = ["сайт", "бот", "лендинг", "парсинг", "телеграм", "монтаж", "видео"]
